@@ -12,12 +12,12 @@
 
 ### 🛠️ Technologies & Stack
 
-- **Backend**: [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/) [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/) [![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/en) [![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/) [![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)](https://nestjs.com/) [![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)](https://www.php.net/) [![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white)](https://symfony.com/)
-- **Frontend**: [![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/) [![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)](https://angular.io/) [![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)](https://redux-toolkit.js.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-- **DBs**: [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/) [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)](https://www.sqlite.org/) [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/) [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/) [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)](https://firebase.google.com/)
-- **ORM/ODM**: [![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat&logo=sequelize&logoColor=white)](https://sequelize.org/) [![TypeORM](./typeorm.svg)](https://typeorm.io/) [![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)](https://mongoosejs.com/)
-- **UI libraries**: [![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat&logo=ant-design&logoColor=white)](https://ant.design/) [![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat&logo=mui&logoColor=white)](https://mui.com/material-ui/) [![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-- **Other**: [![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/) [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/) [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)](https://www.postman.com/) [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
+- **Backend**: [![Python](./icons/python.svg)](https://www.python.org/) [![FastAPI](./icons/fastapi.svg)](https://fastapi.tiangolo.com/) [![Node.js](./icons/nodejs.svg)](https://nodejs.org/en) [![Express.js](./icons/express.svg)](https://expressjs.com/) [![NestJS](./icons/nestjs.svg)](https://nestjs.com/) [![PHP](./icons/php.svg)](https://www.php.net/) [![Symfony](./icons/symfony.svg)](https://symfony.com/)
+- **Frontend**: [![React](./icons/react.svg)](https://react.dev/) [![Angular](./icons/angular.svg)](https://angular.io/) [![Redux](./icons/redux.svg)](https://redux-toolkit.js.org/) [![JavaScript](./icons/javascript.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![TypeScript](./icons/typescript.svg)](https://www.typescriptlang.org/)
+- **DBs**: [![PostgreSQL](./icons/postgresql.svg)](https://www.postgresql.org/) [![SQLite](./icons/sqlite.svg)](https://www.sqlite.org/) [![MySQL](./icons/mysql.svg)](https://www.mysql.com/) [![MongoDB](./icons/mongodb.svg)](https://www.mongodb.com/) [![Firebase](./icons/firebase.svg)](https://firebase.google.com/)
+- **ORM/ODM**: [![Sequelize](./icons/sequelize.svg)](https://sequelize.org/) [![TypeORM](./icons/typeorm.svg)](https://typeorm.io/) [![Mongoose](./icons/mongoose.svg)](https://mongoosejs.com/)
+- **UI libraries**: [![Ant Design](./icons/antdesign.svg)](https://ant.design/) [![Material UI](./icons/mui.svg)](https://mui.com/material-ui/) [![Bootstrap](./icons/bootstrap.svg)](https://getbootstrap.com/)
+- **Other**: [![Git](./icons/git.svg)](https://git-scm.com/) [![Docker](./icons/docker.svg)](https://www.docker.com/) [![Postman](./icons/postman.svg)](https://www.postman.com/) [![Figma](./icons/figma.svg)](https://www.figma.com/)
 
 
 ---
@@ -35,7 +35,7 @@
 <!--
 **Passion4Coder/Passion4Coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Here are some ideas how to get started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
